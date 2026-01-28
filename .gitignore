@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+*.pid
+
+# Chrome profile (used for testing)
+chrome-profile/
+
+# Data files (contain personal trades)
+trades.json
+auth-data.json
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temp files
+new-tokens.txt
+*.tmp
