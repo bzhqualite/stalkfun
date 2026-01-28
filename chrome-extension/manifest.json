@@ -23,14 +23,7 @@
       "128": "icon128.png"
     }
   },
-  "content_scripts": [
-    {
-      "matches": ["https://stalk.fun/print-scan*"],
-      "js": ["content.js"],
-      "run_at": "document_idle"
-    }
-  ],
-  "background": {
+    "background": {
     "service_worker": "background.js"
   },
   "icons": {
