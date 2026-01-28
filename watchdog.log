@@ -1,0 +1,72 @@
+[2026-01-28 08:59:49] 🐕 Watchdog démarré
+[2026-01-28 08:59:49]    Intervalle de vérification: 30 secondes
+[2026-01-28 08:59:49]    Dashboard: http://localhost:3000
+[2026-01-28 08:59:50] 🚀 Démarrage du bot...
+[2026-01-28 08:59:50] ✅ Bot démarré avec PID 70061
+[2026-01-28 08:59:58] 🐕 Watchdog démarré
+[2026-01-28 08:59:58]    Intervalle de vérification: 30 secondes
+[2026-01-28 08:59:58]    Dashboard: http://localhost:3000
+[2026-01-28 08:59:58] 🛑 Arrêt du bot (PID: 70061)...
+[2026-01-28 09:00:01] 🚀 Démarrage du bot...
+[2026-01-28 09:00:01] ✅ Bot démarré avec PID 70314
+[2026-01-28 10:16:14] 🐕 Watchdog démarré
+[2026-01-28 10:16:14]    Intervalle de vérification: 30 secondes
+[2026-01-28 10:16:14]    Dashboard: http://localhost:3000
+[2026-01-28 10:16:15] ⛔ Watchdog arrêté
+[2026-01-28 10:16:15] 🚀 Démarrage du bot...
+[2026-01-28 10:16:15] ✅ Bot démarré avec PID 51459
+[2026-01-28 10:16:34] ⛔ Watchdog arrêté
+[2026-01-28 10:16:34] 🛑 Arrêt du bot (PID: 51459)...
+[2026-01-28 10:16:48] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 10:17:18] ⚠️ Bot ne répond pas (tentative 2/3)
+[2026-01-28 10:17:49] ⚠️ Bot ne répond pas (tentative 3/3)
+[2026-01-28 10:17:49] ❌ Bot down - Redémarrage...
+[2026-01-28 10:17:51] 🚀 Démarrage du bot...
+[2026-01-28 10:17:51] ✅ Bot démarré avec PID 53702
+[2026-01-28 10:43:29] ⛔ Watchdog arrêté
+[2026-01-28 10:57:29] 🐕 Watchdog démarré
+[2026-01-28 10:57:29]    Intervalle de vérification: 30 secondes
+[2026-01-28 10:57:29]    Dashboard: http://localhost:3000
+[2026-01-28 10:57:30] 🚀 Démarrage du bot...
+[2026-01-28 10:57:30] ✅ Bot démarré avec PID 8336
+[2026-01-28 11:06:34] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 11:07:04] ✅ Bot de nouveau opérationnel
+[2026-01-28 11:12:05] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 11:12:35] ⚠️ Bot ne répond pas (tentative 2/3)
+[2026-01-28 11:13:05] ✅ Bot de nouveau opérationnel
+[2026-01-28 12:11:14] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 12:11:44] ✅ Bot de nouveau opérationnel
+[2026-01-28 12:52:49] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 12:53:20] ✅ Bot de nouveau opérationnel
+[2026-01-28 12:58:50] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 12:59:20] ⚠️ Bot ne répond pas (tentative 2/3)
+[2026-01-28 12:59:50] ⚠️ Bot ne répond pas (tentative 3/3)
+[2026-01-28 12:59:50] ❌ Bot down - Redémarrage...
+[2026-01-28 12:59:52] 🚀 Démarrage du bot...
+[2026-01-28 12:59:52] ✅ Bot démarré avec PID 43420
+[2026-01-28 13:02:28] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 13:02:58] ⚠️ Bot ne répond pas (tentative 2/3)
+[2026-01-28 13:03:28] ⚠️ Bot ne répond pas (tentative 3/3)
+[2026-01-28 13:03:28] ❌ Bot down - Redémarrage...
+[2026-01-28 13:03:30] 🚀 Démarrage du bot...
+[2026-01-28 13:03:30] ✅ Bot démarré avec PID 45738
+[2026-01-28 13:06:05] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 13:06:35] ✅ Bot de nouveau opérationnel
+[2026-01-28 13:26:08] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 13:26:38] ⚠️ Bot ne répond pas (tentative 2/3)
+[2026-01-28 13:27:08] ⚠️ Bot ne répond pas (tentative 3/3)
+[2026-01-28 13:27:08] ❌ Bot down - Redémarrage...
+[2026-01-28 13:27:10] 🚀 Démarrage du bot...
+[2026-01-28 13:27:10] ✅ Bot démarré avec PID 61319
+[2026-01-28 13:27:45] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 13:28:15] ⚠️ Bot ne répond pas (tentative 2/3)
+[2026-01-28 13:28:45] ⚠️ Bot ne répond pas (tentative 3/3)
+[2026-01-28 13:28:45] ❌ Bot down - Redémarrage...
+[2026-01-28 13:28:47] 🚀 Démarrage du bot...
+[2026-01-28 13:28:47] ✅ Bot démarré avec PID 62427
+[2026-01-28 13:29:22] ⚠️ Bot ne répond pas (tentative 1/3)
+[2026-01-28 13:29:53] ⚠️ Bot ne répond pas (tentative 2/3)
+[2026-01-28 13:30:23] ⚠️ Bot ne répond pas (tentative 3/3)
+[2026-01-28 13:30:23] ❌ Bot down - Redémarrage...
+[2026-01-28 13:30:25] 🚀 Démarrage du bot...
+[2026-01-28 13:30:25] ✅ Bot démarré avec PID 63619

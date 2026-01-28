@@ -1,0 +1,88 @@
+🚀 Lancement du scraper StalkFun en mode standalone...
+🌐 Démarrage du scraper avec profil dédié...
+   📁 Profil Chrome créé: ./chrome-profile
+   ⚠️ PREMIÈRE FOIS: Vous devez vous connecter à stalk.fun!
+   ⚠️ Lancez: node src/stalkfun-scraper.js --login
+📄 Navigation vers stalk.fun/print-scan...
+⏳ Attente du chargement complet...
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🔄 Fermeture des popups...
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+📸 Capture d'écran sauvegardée: ./debug-stalkfun.png
+🎯 Tokens pump trouvés sur /print-scan: 0
+   ⚠️ UNIQUEMENT les tokens de la page /print-scan seront achetés
+✅ Page chargée, démarrage de la surveillance...
+🔍 Scraper scan #1...
+   📊 0 token(s) pump sur /print-scan, 0 nouveau(x)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+⚠️ Navigation vers /print-scan...
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+🎯 API print-scan-leaderboard: 0 tokens capturés (page /print-scan uniquement)
+❌ Erreur de scan: page.waitForTimeout: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+🔍 Scraper scan #11...
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+🔍 Scraper scan #21...
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+🔍 Scraper scan #31...
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page
+❌ Erreur de scan: page.evaluate: Target page, context or browser has been closed
+❌ Impossible de recharger la page

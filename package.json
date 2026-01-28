@@ -1,0 +1,19 @@
+{
+  "name": "stalkfun-simulator",
+  "version": "1.0.0",
+  "description": "Bot de simulation d'achat de memecoins basé sur StalkFun Print Scan",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dashboard": "node src/dashboard-server.js",
+    "scraper": "node src/scraper.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "playwright": "^1.58.0",
+    "ws": "^8.16.0"
+  }
+}

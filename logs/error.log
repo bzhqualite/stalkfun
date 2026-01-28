@@ -1,0 +1,170 @@
+2026-01-28 09:00:53: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:00:53:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:00:53:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:00:53:     at Server.listen (node:net:2099:7)
+2026-01-28 09:00:53:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:00:53:     at new Promise (<anonymous>)
+2026-01-28 09:00:53:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:00:53:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:00:53:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:00:53:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:00:53:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:00:53:   code: 'EADDRINUSE',
+2026-01-28 09:00:53:   errno: -48,
+2026-01-28 09:00:53:   syscall: 'listen',
+2026-01-28 09:00:53:   address: '::',
+2026-01-28 09:00:53:   port: 3000
+2026-01-28 09:00:53: }
+2026-01-28 09:00:54: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:00:54:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:00:54:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:00:54:     at Server.listen (node:net:2099:7)
+2026-01-28 09:00:54:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:00:54:     at new Promise (<anonymous>)
+2026-01-28 09:00:54:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:00:54:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:00:54:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:00:54:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:00:54:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:00:54:   code: 'EADDRINUSE',
+2026-01-28 09:00:54:   errno: -48,
+2026-01-28 09:00:54:   syscall: 'listen',
+2026-01-28 09:00:54:   address: '::',
+2026-01-28 09:00:54:   port: 3000
+2026-01-28 09:00:54: }
+2026-01-28 09:00:54: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:00:54:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:00:54:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:00:54:     at Server.listen (node:net:2099:7)
+2026-01-28 09:00:54:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:00:54:     at new Promise (<anonymous>)
+2026-01-28 09:00:54:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:00:54:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:00:54:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:00:54:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:00:54:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:00:54:   code: 'EADDRINUSE',
+2026-01-28 09:00:54:   errno: -48,
+2026-01-28 09:00:54:   syscall: 'listen',
+2026-01-28 09:00:54:   address: '::',
+2026-01-28 09:00:54:   port: 3000
+2026-01-28 09:00:54: }
+2026-01-28 09:00:54: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:00:54:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:00:54:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:00:54:     at Server.listen (node:net:2099:7)
+2026-01-28 09:00:54:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:00:54:     at new Promise (<anonymous>)
+2026-01-28 09:00:54:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:00:54:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:00:54:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:00:54:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:00:54:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:00:54:   code: 'EADDRINUSE',
+2026-01-28 09:00:54:   errno: -48,
+2026-01-28 09:00:54:   syscall: 'listen',
+2026-01-28 09:00:54:   address: '::',
+2026-01-28 09:00:54:   port: 3000
+2026-01-28 09:00:54: }
+2026-01-28 09:00:55: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:00:55:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:00:55:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:00:55:     at Server.listen (node:net:2099:7)
+2026-01-28 09:00:55:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:00:55:     at new Promise (<anonymous>)
+2026-01-28 09:00:55:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:00:55:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:00:55:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:00:55:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:00:55:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:00:55:   code: 'EADDRINUSE',
+2026-01-28 09:00:55:   errno: -48,
+2026-01-28 09:00:55:   syscall: 'listen',
+2026-01-28 09:00:55:   address: '::',
+2026-01-28 09:00:55:   port: 3000
+2026-01-28 09:00:55: }
+2026-01-28 09:00:55: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:00:55:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:00:55:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:00:55:     at Server.listen (node:net:2099:7)
+2026-01-28 09:00:55:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:00:55:     at new Promise (<anonymous>)
+2026-01-28 09:00:55:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:00:55:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:00:55:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:00:55:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:00:55:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:00:55:   code: 'EADDRINUSE',
+2026-01-28 09:00:55:   errno: -48,
+2026-01-28 09:00:55:   syscall: 'listen',
+2026-01-28 09:00:55:   address: '::',
+2026-01-28 09:00:55:   port: 3000
+2026-01-28 09:00:55: }
+2026-01-28 09:00:56: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:00:56:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:00:56:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:00:56:     at Server.listen (node:net:2099:7)
+2026-01-28 09:00:56:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:00:56:     at new Promise (<anonymous>)
+2026-01-28 09:00:56:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:00:56:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:00:56:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:00:56:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:00:56:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:00:56:   code: 'EADDRINUSE',
+2026-01-28 09:00:56:   errno: -48,
+2026-01-28 09:00:56:   syscall: 'listen',
+2026-01-28 09:00:56:   address: '::',
+2026-01-28 09:00:56:   port: 3000
+2026-01-28 09:00:56: }
+2026-01-28 09:00:58: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:00:58:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:00:58:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:00:58:     at Server.listen (node:net:2099:7)
+2026-01-28 09:00:58:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:00:58:     at new Promise (<anonymous>)
+2026-01-28 09:00:58:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:00:58:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:00:58:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:00:58:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:00:58:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:00:58:   code: 'EADDRINUSE',
+2026-01-28 09:00:58:   errno: -48,
+2026-01-28 09:00:58:   syscall: 'listen',
+2026-01-28 09:00:58:   address: '::',
+2026-01-28 09:00:58:   port: 3000
+2026-01-28 09:00:58: }
+2026-01-28 09:00:59: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:00:59:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:00:59:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:00:59:     at Server.listen (node:net:2099:7)
+2026-01-28 09:00:59:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:00:59:     at new Promise (<anonymous>)
+2026-01-28 09:00:59:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:00:59:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:00:59:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:00:59:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:00:59:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:00:59:   code: 'EADDRINUSE',
+2026-01-28 09:00:59:   errno: -48,
+2026-01-28 09:00:59:   syscall: 'listen',
+2026-01-28 09:00:59:   address: '::',
+2026-01-28 09:00:59:   port: 3000
+2026-01-28 09:00:59: }
+2026-01-28 09:01:02: Error: listen EADDRINUSE: address already in use :::3000
+2026-01-28 09:01:02:     at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+2026-01-28 09:01:02:     at listenInCluster (node:net:1994:12)
+2026-01-28 09:01:02:     at Server.listen (node:net:2099:7)
+2026-01-28 09:01:02:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:243:12
+2026-01-28 09:01:02:     at new Promise (<anonymous>)
+2026-01-28 09:01:02:     at startDashboardServer (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/dashboard-server.js:242:10)
+2026-01-28 09:01:02:     at main (file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:58:11)
+2026-01-28 09:01:02:     at file:///Users/chistopherkenny/Documents/CLAUDE/staklfun/src/index.js:75:1
+2026-01-28 09:01:02:     at ModuleJob.run (node:internal/modules/esm/module_job:272:25)
+2026-01-28 09:01:02:     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:580:26) {
+2026-01-28 09:01:02:   code: 'EADDRINUSE',
+2026-01-28 09:01:02:   errno: -48,
+2026-01-28 09:01:02:   syscall: 'listen',
+2026-01-28 09:01:02:   address: '::',
+2026-01-28 09:01:02:   port: 3000
+2026-01-28 09:01:02: }

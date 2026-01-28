@@ -1,0 +1,1715 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StalkFun Simulator - Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 100%);
+      color: #e0e0e0;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #888;
+      font-size: 1rem;
+    }
+
+    .status-bar {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+
+    .status-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    .status-dot.active { background: #00ff88; }
+    .status-dot.inactive { background: #ff4444; animation: none; }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .stat-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0,212,255,0.1);
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .stat-value {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .stat-value.positive { color: #00ff88; }
+    .stat-value.negative { color: #ff4466; }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+      color: white;
+    }
+
+    .btn-danger {
+      background: rgba(255,68,102,0.2);
+      color: #ff4466;
+      border: 1px solid rgba(255,68,102,0.3);
+    }
+
+    button:hover {
+      transform: scale(1.02);
+      opacity: 0.9;
+    }
+
+    .trades-section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .trade-count {
+      background: rgba(0,212,255,0.2);
+      color: #00d4ff;
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+    }
+
+    .trades-table {
+      width: 100%;
+      background: rgba(255,255,255,0.02);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .trades-table table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .trades-table th {
+      background: rgba(255,255,255,0.05);
+      padding: 16px;
+      text-align: left;
+      font-size: 0.85rem;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .trades-table td {
+      padding: 16px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      vertical-align: middle;
+    }
+
+    .trades-table tr:hover {
+      background: rgba(255,255,255,0.02);
+    }
+
+    .token-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .token-symbol {
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    .token-name {
+      font-size: 0.8rem;
+      color: #666;
+      max-width: 150px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .token-address {
+      font-family: monospace;
+      font-size: 0.75rem;
+      color: #555;
+    }
+
+    .pnl-positive { color: #00ff88; }
+    .pnl-negative { color: #ff4466; }
+
+    .multiplier {
+      font-weight: bold;
+    }
+
+    .multiplier.good { color: #00ff88; }
+    .multiplier.bad { color: #ff4466; }
+
+    .time-ago {
+      font-size: 0.85rem;
+      color: #666;
+    }
+
+    .external-link {
+      color: #00d4ff;
+      text-decoration: none;
+      font-size: 0.8rem;
+    }
+
+    .external-link:hover {
+      text-decoration: underline;
+    }
+
+    .chart-cell {
+      width: 120px;
+      height: 50px;
+    }
+
+    .mini-chart {
+      width: 120px;
+      height: 50px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: #666;
+    }
+
+    .empty-state-icon {
+      font-size: 4rem;
+      margin-bottom: 20px;
+    }
+
+    .console-section {
+      margin-top: 30px;
+    }
+
+    .console-section h2 {
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .console-box {
+      background: #0a0a12;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 15px;
+      height: 200px;
+      overflow-y: auto;
+      font-family: 'Monaco', 'Menlo', monospace;
+      font-size: 0.8rem;
+      line-height: 1.6;
+    }
+
+    .console-box::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .console-box::-webkit-scrollbar-track {
+      background: rgba(255,255,255,0.05);
+      border-radius: 3px;
+    }
+
+    .console-box::-webkit-scrollbar-thumb {
+      background: rgba(255,255,255,0.2);
+      border-radius: 3px;
+    }
+
+    .log-entry {
+      padding: 2px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.03);
+    }
+
+    .log-time {
+      color: #666;
+      margin-right: 10px;
+    }
+
+    .log-info { color: #00d4ff; }
+    .log-success { color: #00ff88; }
+    .log-warning { color: #ffaa00; }
+    .log-error { color: #ff4466; }
+    .log-trade { color: #7b2cbf; }
+
+    .console-status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: #666;
+    }
+
+    .console-status .status-dot {
+      width: 6px;
+      height: 6px;
+    }
+
+    .notification {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      padding: 16px 24px;
+      background: rgba(0,212,255,0.9);
+      color: #000;
+      border-radius: 12px;
+      font-weight: 500;
+      animation: slideIn 0.3s ease;
+      z-index: 1000;
+    }
+
+    @keyframes slideIn {
+      from {
+        transform: translateX(100%);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    .best-worst {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .highlight-card {
+      background: rgba(255,255,255,0.03);
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .highlight-card h3 {
+      font-size: 0.9rem;
+      color: #888;
+      margin-bottom: 12px;
+    }
+
+    .highlight-card.best { border-color: rgba(0,255,136,0.3); }
+    .highlight-card.worst { border-color: rgba(255,68,102,0.3); }
+
+    /* Tabs Navigation */
+    .tabs-nav {
+      display: flex;
+      gap: 0;
+      margin-bottom: 20px;
+      border-bottom: 2px solid rgba(255,255,255,0.1);
+    }
+
+    .tab-btn {
+      padding: 12px 24px;
+      background: transparent;
+      border: none;
+      color: #888;
+      font-size: 1rem;
+      cursor: pointer;
+      position: relative;
+      transition: color 0.2s;
+    }
+
+    .tab-btn:hover {
+      color: #00d4ff;
+    }
+
+    .tab-btn.active {
+      color: #00d4ff;
+    }
+
+    .tab-btn.active::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+    }
+
+    .tab-content {
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    /* Portfolio Chart */
+    .portfolio-chart-container {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .portfolio-chart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .portfolio-chart-header h3 {
+      font-size: 1.2rem;
+      color: #fff;
+    }
+
+    .chart-timeframe {
+      display: flex;
+      gap: 8px;
+    }
+
+    .timeframe-btn {
+      padding: 6px 12px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      color: #888;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .timeframe-btn:hover, .timeframe-btn.active {
+      background: rgba(0,212,255,0.2);
+      border-color: rgba(0,212,255,0.3);
+      color: #00d4ff;
+    }
+
+    .portfolio-chart {
+      height: 300px;
+      position: relative;
+    }
+
+    .chart-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .chart-stat {
+      text-align: center;
+    }
+
+    .chart-stat-label {
+      font-size: 0.75rem;
+      color: #666;
+      margin-bottom: 4px;
+    }
+
+    .chart-stat-value {
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .best-worst {
+        grid-template-columns: 1fr;
+      }
+
+      .trades-table {
+        overflow-x: auto;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>StalkFun Simulator</h1>
+      <p class="subtitle">Simulation d'achat automatique basée sur Print Scan</p>
+    </header>
+
+    <div class="status-bar">
+      <div class="status-item">
+        <span class="status-dot" id="scanner-status"></span>
+        <span>Scanner</span>
+      </div>
+      <div class="status-item">
+        <span class="status-dot" id="tracker-status"></span>
+        <span>Price Tracker</span>
+      </div>
+      <div class="status-item">
+        <span class="status-dot" id="ws-status"></span>
+        <span>WebSocket</span>
+      </div>
+      <div class="status-item" id="buy-amount-display">
+        Achat: 0.1 SOL
+      </div>
+      <div class="status-item" id="tpsl-display" style="background: rgba(123,44,191,0.2);">
+        <span class="status-dot active" id="tpsl-status"></span>
+        <span>TP: +100% | SL: -50%</span>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total Investi</div>
+        <div class="stat-value" id="total-invested">0.00 SOL</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Valeur Actuelle</div>
+        <div class="stat-value" id="current-value">$0.00</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">PnL Total</div>
+        <div class="stat-value" id="total-pnl">$0.00</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">PnL %</div>
+        <div class="stat-value" id="total-pnl-percent">0.00%</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Trades Gagnants</div>
+        <div class="stat-value positive" id="win-count">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Trades Perdants</div>
+        <div class="stat-value negative" id="loss-count">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">TP Atteints</div>
+        <div class="stat-value positive" id="tp-count">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">SL Atteints</div>
+        <div class="stat-value negative" id="sl-count">0</div>
+      </div>
+      <div class="stat-card" style="border-color: rgba(0,255,136,0.3);">
+        <div class="stat-label">💰 Total Encaissé</div>
+        <div class="stat-value positive" id="total-cashed">$0.00</div>
+      </div>
+    </div>
+
+    <div class="best-worst">
+      <div class="highlight-card best">
+        <h3>Meilleur Trade</h3>
+        <div id="best-trade">-</div>
+      </div>
+      <div class="highlight-card worst">
+        <h3>Pire Trade</h3>
+        <div id="worst-trade">-</div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <input type="text" id="token-input" placeholder="Adresse du token (ex: ABC...pump)" style="padding: 12px 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: #fff; width: 350px; font-size: 0.9rem;">
+      <button class="btn-primary" onclick="addToken()">Ajouter Token</button>
+      <button class="btn-danger" onclick="clearTrades()">Réinitialiser</button>
+      <button style="background: rgba(123,44,191,0.2); color: #7b2cbf; border: 1px solid rgba(123,44,191,0.3);" onclick="showBrowserScript()">Script Browser</button>
+    </div>
+
+    <div id="browser-script-modal" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.8); z-index: 1001; padding: 40px; overflow: auto;">
+      <div style="max-width: 800px; margin: 0 auto; background: #1a1a2e; border-radius: 16px; padding: 30px; border: 1px solid rgba(255,255,255,0.1);">
+        <h2 style="margin-bottom: 20px;">Script Browser pour StalkFun</h2>
+        <p style="margin-bottom: 20px; color: #888;">Copiez ce script et collez-le dans la console de votre navigateur sur la page <a href="https://stalk.fun/print-scan" target="_blank" style="color: #00d4ff;">stalk.fun/print-scan</a></p>
+        <pre id="browser-script-code" style="background: #0f0f1a; padding: 20px; border-radius: 8px; overflow: auto; max-height: 400px; font-size: 0.8rem; line-height: 1.4;"></pre>
+        <div style="margin-top: 20px; display: flex; gap: 10px;">
+          <button class="btn-primary" onclick="copyBrowserScript()">Copier le script</button>
+          <button class="btn-danger" onclick="hideBrowserScript()">Fermer</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabs Navigation -->
+    <div class="tabs-nav">
+      <button class="tab-btn active" onclick="switchTab('trades')">📊 Trades</button>
+      <button class="tab-btn" onclick="switchTab('portfolio')">📈 Portfolio</button>
+    </div>
+
+    <!-- Tab: Trades -->
+    <div id="tab-trades" class="tab-content active">
+      <div class="trades-section">
+        <h2>
+          Trades Actifs
+          <span class="trade-count" id="trade-count">0</span>
+        </h2>
+
+        <div class="trades-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Token</th>
+              <th>MCap Entrée</th>
+              <th>MCap Actuel</th>
+              <th>Évolution</th>
+              <th>Multi</th>
+              <th>Bag</th>
+              <th>💰 Réalisé</th>
+              <th>Valeur Bag</th>
+              <th>PnL Total</th>
+              <th>Temps</th>
+              <th>Liens</th>
+            </tr>
+          </thead>
+          <tbody id="trades-body">
+          </tbody>
+        </table>
+      </div>
+
+      <div class="empty-state" id="empty-state">
+        <div class="empty-state-icon">📊</div>
+        <p>En attente de nouveaux tokens...</p>
+        <p style="margin-top: 10px; font-size: 0.9rem;">Le bot surveille Print Scan et achètera automatiquement les nouveaux tokens détectés.</p>
+      </div>
+    </div>
+
+    <!-- Section Trades Vendus (TP/SL) -->
+    <div class="trades-section" id="sold-section" style="margin-top: 30px; display: none;">
+      <h2>
+        📈 Trades Clôturés (TP/SL)
+        <span class="trade-count" id="sold-count">0</span>
+      </h2>
+
+      <div class="trades-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Token</th>
+              <th>Raison</th>
+              <th>MCap Entrée</th>
+              <th>MCap Sortie</th>
+              <th>PnL Final</th>
+              <th>Durée</th>
+              <th>Liens</th>
+            </tr>
+          </thead>
+          <tbody id="sold-trades-body">
+          </tbody>
+        </table>
+      </div>
+    </div>
+    </div> <!-- End tab-trades -->
+
+    <!-- Tab: Portfolio -->
+    <div id="tab-portfolio" class="tab-content">
+      <div class="portfolio-chart-container">
+        <div class="portfolio-chart-header">
+          <h3>📈 Évolution du Portefeuille</h3>
+          <div class="chart-timeframe">
+            <button class="timeframe-btn active" onclick="setTimeframe('all')">Tout</button>
+            <button class="timeframe-btn" onclick="setTimeframe('1h')">1H</button>
+            <button class="timeframe-btn" onclick="setTimeframe('6h')">6H</button>
+            <button class="timeframe-btn" onclick="setTimeframe('24h')">24H</button>
+          </div>
+        </div>
+        <div class="portfolio-chart">
+          <canvas id="portfolio-chart"></canvas>
+        </div>
+        <div class="chart-stats">
+          <div class="chart-stat">
+            <div class="chart-stat-label">PnL Max</div>
+            <div class="chart-stat-value positive" id="pnl-max">$0.00</div>
+          </div>
+          <div class="chart-stat">
+            <div class="chart-stat-label">PnL Min</div>
+            <div class="chart-stat-value negative" id="pnl-min">$0.00</div>
+          </div>
+          <div class="chart-stat">
+            <div class="chart-stat-label">Drawdown Max</div>
+            <div class="chart-stat-value negative" id="max-drawdown">0%</div>
+          </div>
+          <div class="chart-stat">
+            <div class="chart-stat-label">Durée Session</div>
+            <div class="chart-stat-value" id="session-duration">0m</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Graphique des trades par résultat -->
+      <div class="portfolio-chart-container">
+        <div class="portfolio-chart-header">
+          <h3>🎯 Résultats des Trades</h3>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+          <div style="height: 250px;">
+            <canvas id="trades-pie-chart"></canvas>
+          </div>
+          <div style="height: 250px;">
+            <canvas id="pnl-distribution-chart"></canvas>
+          </div>
+        </div>
+      </div>
+    </div> <!-- End tab-portfolio -->
+
+    <div class="console-section">
+      <h2>
+        🖥️ Console Live
+        <div class="console-status">
+          <span class="status-dot" id="scraper-status"></span>
+          <span id="scraper-status-text">En attente...</span>
+        </div>
+      </h2>
+      <div class="console-box" id="console-box"></div>
+    </div>
+  </div>
+
+  <script>
+    let ws;
+    let trades = [];
+    let soldTrades = [];
+    let stats = {};
+    let tpslConfig = { enabled: true, tpLevels: [], sl: -50, minBag: 10 };
+
+    // Portfolio tracking
+    let portfolioHistory = [];
+    let sessionStart = Date.now();
+    let portfolioChart = null;
+    let pieChart = null;
+    let distributionChart = null;
+    let currentTimeframe = 'all';
+
+    // Fonction pour changer d'onglet
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+
+      document.querySelector(`[onclick="switchTab('${tabName}')"]`).classList.add('active');
+      document.getElementById(`tab-${tabName}`).classList.add('active');
+
+      if (tabName === 'portfolio') {
+        renderPortfolioCharts();
+      }
+    }
+
+    // Enregistrer l'état du portefeuille
+    function recordPortfolioState() {
+      const totalValue = stats.totalCurrentValueUSD || 0;
+      const totalInvested = (stats.totalInvestedSOL || 0) * (stats.solPrice || 130);
+      const pnl = stats.totalPnlUSD || 0;
+
+      portfolioHistory.push({
+        timestamp: Date.now(),
+        value: totalValue,
+        invested: totalInvested,
+        pnl: pnl,
+        pnlPercent: stats.totalPnlPercent || 0,
+        tradeCount: trades.length + soldTrades.length
+      });
+
+      // Garder max 1000 points (environ 3h à 10s d'intervalle)
+      if (portfolioHistory.length > 1000) {
+        portfolioHistory = portfolioHistory.slice(-1000);
+      }
+
+      updatePortfolioStats();
+    }
+
+    function updatePortfolioStats() {
+      if (portfolioHistory.length === 0) return;
+
+      const pnls = portfolioHistory.map(p => p.pnl);
+      const maxPnl = Math.max(...pnls);
+      const minPnl = Math.min(...pnls);
+
+      document.getElementById('pnl-max').textContent = `$${maxPnl.toFixed(2)}`;
+      document.getElementById('pnl-max').className = `chart-stat-value ${maxPnl >= 0 ? 'positive' : 'negative'}`;
+
+      document.getElementById('pnl-min').textContent = `$${minPnl.toFixed(2)}`;
+      document.getElementById('pnl-min').className = `chart-stat-value ${minPnl >= 0 ? 'positive' : 'negative'}`;
+
+      // Calcul du drawdown max
+      let maxDrawdown = 0;
+      let peak = pnls[0];
+      for (const pnl of pnls) {
+        if (pnl > peak) peak = pnl;
+        const drawdown = peak > 0 ? ((peak - pnl) / peak) * 100 : 0;
+        if (drawdown > maxDrawdown) maxDrawdown = drawdown;
+      }
+      document.getElementById('max-drawdown').textContent = `-${maxDrawdown.toFixed(1)}%`;
+
+      // Durée de session
+      const duration = Date.now() - sessionStart;
+      const minutes = Math.floor(duration / 60000);
+      const hours = Math.floor(minutes / 60);
+      if (hours > 0) {
+        document.getElementById('session-duration').textContent = `${hours}h ${minutes % 60}m`;
+      } else {
+        document.getElementById('session-duration').textContent = `${minutes}m`;
+      }
+    }
+
+    function setTimeframe(tf) {
+      currentTimeframe = tf;
+      document.querySelectorAll('.timeframe-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelector(`[onclick="setTimeframe('${tf}')"]`).classList.add('active');
+      renderPortfolioCharts();
+    }
+
+    function getFilteredHistory() {
+      if (currentTimeframe === 'all') return portfolioHistory;
+
+      const now = Date.now();
+      const timeframes = {
+        '1h': 60 * 60 * 1000,
+        '6h': 6 * 60 * 60 * 1000,
+        '24h': 24 * 60 * 60 * 1000
+      };
+
+      const cutoff = now - timeframes[currentTimeframe];
+      return portfolioHistory.filter(p => p.timestamp >= cutoff);
+    }
+
+    function renderPortfolioCharts() {
+      renderMainChart();
+      renderPieChart();
+      renderDistributionChart();
+    }
+
+    function renderMainChart() {
+      const ctx = document.getElementById('portfolio-chart');
+      if (!ctx) return;
+
+      const history = getFilteredHistory();
+      if (history.length < 2) {
+        // Pas assez de données
+        if (portfolioChart) {
+          portfolioChart.destroy();
+          portfolioChart = null;
+        }
+        return;
+      }
+
+      const labels = history.map(p => {
+        const date = new Date(p.timestamp);
+        return date.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+      });
+
+      const pnlData = history.map(p => p.pnl);
+      const isPositive = pnlData[pnlData.length - 1] >= 0;
+
+      if (portfolioChart) {
+        portfolioChart.data.labels = labels;
+        portfolioChart.data.datasets[0].data = pnlData;
+        portfolioChart.data.datasets[0].borderColor = isPositive ? '#00ff88' : '#ff4466';
+        portfolioChart.data.datasets[0].backgroundColor = isPositive
+          ? 'rgba(0, 255, 136, 0.1)'
+          : 'rgba(255, 68, 102, 0.1)';
+        portfolioChart.update('none');
+        return;
+      }
+
+      portfolioChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: labels,
+          datasets: [{
+            label: 'PnL ($)',
+            data: pnlData,
+            borderColor: isPositive ? '#00ff88' : '#ff4466',
+            backgroundColor: isPositive ? 'rgba(0, 255, 136, 0.1)' : 'rgba(255, 68, 102, 0.1)',
+            borderWidth: 2,
+            fill: true,
+            tension: 0.3,
+            pointRadius: 0,
+            pointHoverRadius: 5,
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: {
+            intersect: false,
+            mode: 'index',
+          },
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              backgroundColor: 'rgba(0,0,0,0.8)',
+              titleColor: '#fff',
+              bodyColor: '#fff',
+              callbacks: {
+                label: (ctx) => `PnL: $${ctx.raw.toFixed(2)}`
+              }
+            }
+          },
+          scales: {
+            x: {
+              display: true,
+              grid: { color: 'rgba(255,255,255,0.05)' },
+              ticks: { color: '#666', maxTicksLimit: 10 }
+            },
+            y: {
+              display: true,
+              grid: { color: 'rgba(255,255,255,0.05)' },
+              ticks: {
+                color: '#666',
+                callback: (value) => `$${value}`
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function renderPieChart() {
+      const ctx = document.getElementById('trades-pie-chart');
+      if (!ctx) return;
+
+      const allTrades = [...trades, ...soldTrades];
+      const wins = allTrades.filter(t => (t.pnlPercent || 0) > 0).length;
+      const losses = allTrades.filter(t => (t.pnlPercent || 0) < 0).length;
+      const neutral = allTrades.filter(t => (t.pnlPercent || 0) === 0).length;
+
+      if (pieChart) {
+        pieChart.data.datasets[0].data = [wins, losses, neutral];
+        pieChart.update('none');
+        return;
+      }
+
+      pieChart = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: ['Gagnants', 'Perdants', 'Neutres'],
+          datasets: [{
+            data: [wins, losses, neutral],
+            backgroundColor: ['#00ff88', '#ff4466', '#666'],
+            borderWidth: 0,
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { color: '#888', padding: 20 }
+            },
+            title: {
+              display: true,
+              text: 'Win Rate',
+              color: '#fff',
+              font: { size: 14 }
+            }
+          }
+        }
+      });
+    }
+
+    function renderDistributionChart() {
+      const ctx = document.getElementById('pnl-distribution-chart');
+      if (!ctx) return;
+
+      const allTrades = [...trades, ...soldTrades];
+
+      // Catégoriser les PnL
+      const ranges = {
+        '< -50%': 0,
+        '-50% à -25%': 0,
+        '-25% à 0%': 0,
+        '0% à +50%': 0,
+        '+50% à +100%': 0,
+        '> +100%': 0
+      };
+
+      allTrades.forEach(t => {
+        const pnl = t.pnlPercent || 0;
+        if (pnl < -50) ranges['< -50%']++;
+        else if (pnl < -25) ranges['-50% à -25%']++;
+        else if (pnl < 0) ranges['-25% à 0%']++;
+        else if (pnl < 50) ranges['0% à +50%']++;
+        else if (pnl < 100) ranges['+50% à +100%']++;
+        else ranges['> +100%']++;
+      });
+
+      if (distributionChart) {
+        distributionChart.data.datasets[0].data = Object.values(ranges);
+        distributionChart.update('none');
+        return;
+      }
+
+      distributionChart = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: Object.keys(ranges),
+          datasets: [{
+            label: 'Nombre de trades',
+            data: Object.values(ranges),
+            backgroundColor: [
+              '#ff4466', '#ff6666', '#ff9999',
+              '#66ff88', '#00ff88', '#00cc66'
+            ],
+            borderWidth: 0,
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            title: {
+              display: true,
+              text: 'Distribution des PnL',
+              color: '#fff',
+              font: { size: 14 }
+            }
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              ticks: { color: '#666', font: { size: 10 } }
+            },
+            y: {
+              grid: { color: 'rgba(255,255,255,0.05)' },
+              ticks: { color: '#666', stepSize: 1 }
+            }
+          }
+        }
+      });
+    }
+
+    function connectWebSocket() {
+      const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+      ws = new WebSocket(`${protocol}//${window.location.host}`);
+
+      ws.onopen = () => {
+        document.getElementById('ws-status').classList.add('active');
+        document.getElementById('ws-status').classList.remove('inactive');
+      };
+
+      ws.onclose = () => {
+        document.getElementById('ws-status').classList.remove('active');
+        document.getElementById('ws-status').classList.add('inactive');
+        // Reconnexion automatique
+        setTimeout(connectWebSocket, 3000);
+      };
+
+      ws.onmessage = (event) => {
+        const data = JSON.parse(event.data);
+        handleMessage(data);
+      };
+    }
+
+    function handleMessage(data) {
+      switch (data.type) {
+        case 'init':
+          trades = (data.trades || []).filter(t => t.status === 'active');
+          soldTrades = (data.trades || []).filter(t => t.status === 'sold');
+          stats = data.stats || {};
+          updateStatus(data.status);
+          if (data.status?.config) {
+            tpslConfig = {
+              enabled: data.status.config.tpslEnabled,
+              tpLevels: data.status.config.tpLevels || [],
+              sl: data.status.config.stopLossPercent,
+              minBag: data.status.config.minBagPercent || 10,
+              trailingStop: data.status.config.trailingStop || null
+            };
+            updateTPSLDisplay();
+          }
+          addLog('info', 'Connecté au serveur');
+          break;
+        case 'newTrade':
+          trades.push(data.trade);
+          stats = data.stats;
+          showNotification(`Nouveau trade: ${data.trade.tokenSymbol}`);
+          addLog('trade', `💰 ACHAT: ${data.trade.tokenSymbol} @ ${formatMcap(data.trade.initialMcap)}`);
+          break;
+        case 'priceUpdate':
+          const index = trades.findIndex(t => t.tokenAddress === data.trade.tokenAddress);
+          if (index !== -1) {
+            trades[index] = data.trade;
+          }
+          stats = data.stats;
+          // Mise à jour partielle sans recréer le tableau
+          updateTradeRow(data.trade);
+          updateStatsOnly();
+          return; // Ne pas appeler render()
+        case 'tradeSold':
+          // Retirer du tableau actif et ajouter aux vendus
+          trades = trades.filter(t => t.tokenAddress !== data.trade.tokenAddress);
+          soldTrades.push(data.trade);
+          stats = data.stats;
+          const reasonLabels = {
+            tp: '🎯 TAKE PROFIT',
+            sl: '🛑 STOP LOSS',
+            trailing: '🔄 TRAILING STOP',
+            manual: '✋ MANUEL'
+          };
+          const reason = reasonLabels[data.trade.soldReason] || '💰 VENTE';
+          showNotification(`${reason}: ${data.trade.tokenSymbol} (${data.trade.pnlPercent >= 0 ? '+' : ''}${data.trade.pnlPercent.toFixed(2)}%)`);
+          addLog(data.trade.soldReason === 'tp' || data.trade.soldReason === 'trailing' ? 'success' : 'warning',
+            `${reason}: ${data.trade.tokenSymbol} @ ${data.trade.pnlPercent >= 0 ? '+' : ''}${data.trade.pnlPercent.toFixed(2)}%`);
+          break;
+        case 'trailingActivated':
+          // Trailing stop activé sur un trade
+          const tIdx = trades.findIndex(t => t.tokenAddress === data.trade.tokenAddress);
+          if (tIdx !== -1) {
+            trades[tIdx] = data.trade;
+          }
+          stats = data.stats;
+          showNotification(`🔄 Trailing activé: ${data.trade.tokenSymbol}`);
+          addLog('info', `🔄 TRAILING STOP ACTIVÉ: ${data.trade.tokenSymbol} @ +${CONFIG?.TRAILING_STOP?.ACTIVATION_PERCENT || 50}%`);
+          updateTradeRow(data.trade);
+          updateStatsOnly();
+          return;
+        case 'partialSell':
+          // Mise à jour du trade avec la vente partielle
+          const pIdx = trades.findIndex(t => t.tokenAddress === data.trade.tokenAddress);
+          if (pIdx !== -1) {
+            trades[pIdx] = data.trade;
+          }
+          stats = data.stats;
+          const levelName = data.level?.name || 'TP';
+          const sellInfo = data.sellInfo;
+          showNotification(`💰 ${levelName}: ${data.trade.tokenSymbol} - Vendu ${sellInfo.percentSold}% @ ${sellInfo.multiplier.toFixed(1)}x`);
+          addLog('success', `💰 ${levelName}: ${data.trade.tokenSymbol} - $${sellInfo.valueSoldUSD.toFixed(2)} (bag: ${data.trade.remainingBagPercent.toFixed(0)}%)`);
+          updateTradeRow(data.trade);
+          updateStatsOnly();
+          return;
+        case 'clear':
+          trades = [];
+          soldTrades = [];
+          stats = {};
+          addLog('warning', 'Tous les trades ont été supprimés');
+          break;
+        case 'log':
+          addLog(data.level || 'info', data.message);
+          return; // Ne pas appeler render()
+        case 'scraperStatus':
+          updateScraperStatus(data.status);
+          return; // Ne pas appeler render()
+      }
+      render();
+    }
+
+    // Mise à jour des stats seulement (sans recréer le tableau)
+    function updateStatsOnly() {
+      document.getElementById('total-invested').textContent = `${stats.totalInvestedSOL?.toFixed(2) || 0} SOL`;
+      document.getElementById('current-value').textContent = `$${stats.totalCurrentValueUSD?.toFixed(2) || 0}`;
+
+      const pnlEl = document.getElementById('total-pnl');
+      pnlEl.textContent = `$${stats.totalPnlUSD?.toFixed(2) || 0}`;
+      pnlEl.className = `stat-value ${stats.totalPnlUSD >= 0 ? 'positive' : 'negative'}`;
+
+      const pnlPercentEl = document.getElementById('total-pnl-percent');
+      pnlPercentEl.textContent = `${stats.totalPnlPercent?.toFixed(2) || 0}%`;
+      pnlPercentEl.className = `stat-value ${stats.totalPnlPercent >= 0 ? 'positive' : 'negative'}`;
+
+      document.getElementById('win-count').textContent = stats.winCount || 0;
+      document.getElementById('loss-count').textContent = stats.lossCount || 0;
+
+      // TP/SL counts
+      const tpCount = soldTrades.filter(t => t.soldReason === 'tp').length;
+      const slCount = soldTrades.filter(t => t.soldReason === 'sl').length;
+      document.getElementById('tp-count').textContent = tpCount;
+      document.getElementById('sl-count').textContent = slCount;
+
+      // Total encaissé (ventes partielles + trades vendus)
+      const cashedFromActive = trades.reduce((sum, t) => sum + (t.totalSoldUSD || 0), 0);
+      const cashedFromSold = soldTrades.reduce((sum, t) => sum + (t.totalSoldUSD || 0) + (t.currentValueUSD || 0), 0);
+      document.getElementById('total-cashed').textContent = `$${(cashedFromActive + cashedFromSold).toFixed(2)}`;
+
+      if (stats.bestTrade) {
+        document.getElementById('best-trade').innerHTML = `
+          <strong>${stats.bestTrade.tokenSymbol}</strong>
+          <span class="pnl-positive">+${stats.bestTrade.pnlPercent.toFixed(2)}%</span>
+        `;
+      }
+      if (stats.worstTrade) {
+        document.getElementById('worst-trade').innerHTML = `
+          <strong>${stats.worstTrade.tokenSymbol}</strong>
+          <span class="pnl-negative">${stats.worstTrade.pnlPercent.toFixed(2)}%</span>
+        `;
+      }
+
+      // Enregistrer l'état du portefeuille pour le graphique
+      recordPortfolioState();
+    }
+
+    // Mise à jour d'une ligne de trade spécifique
+    function updateTradeRow(trade) {
+      const rowId = `row-${trade.tokenAddress.slice(0, 8)}`;
+      const row = document.getElementById(rowId);
+      if (!row) return;
+
+      const multiplier = trade.buyPrice > 0 ? trade.currentPrice / trade.buyPrice : 1;
+      const bagPercent = trade.remainingBagPercent || 100;
+      const totalSold = trade.totalSoldUSD || 0;
+
+      // Mettre à jour les cellules qui changent
+      row.querySelector('.mcap-current').textContent = formatMcap(trade.currentMcap);
+
+      const multiplierEl = row.querySelector('.multiplier');
+      multiplierEl.textContent = `${multiplier.toFixed(2)}x`;
+      multiplierEl.className = `multiplier ${multiplier >= 1 ? 'good' : 'bad'}`;
+
+      // Bag %
+      const bagEl = row.querySelector('.bag-cell');
+      if (bagEl) {
+        bagEl.innerHTML = `<span style="color:${bagPercent < 50 ? '#ffaa00' : '#00d4ff'}">${bagPercent.toFixed(0)}%</span>`;
+      }
+
+      // Profit réalisé
+      const realizedEl = row.querySelector('.realized-cell');
+      if (realizedEl) {
+        const profitPercent = trade.buyAmountUSD > 0 ? ((totalSold / trade.buyAmountUSD) * 100).toFixed(0) : 0;
+        realizedEl.innerHTML = `
+          <span style="color:${totalSold > 0 ? '#00ff88' : '#666'}; font-weight:${totalSold > 0 ? 'bold' : 'normal'}">
+            ${totalSold > 0 ? '+$' + totalSold.toFixed(2) : '-'}
+          </span>
+          ${totalSold > 0 ? `<br><small style="color:#00ff88">+${profitPercent}% récup</small>` : ''}
+        `;
+      }
+
+      // Valeur du bag restant
+      const bagValueEl = row.querySelector('.bag-value-cell');
+      if (bagValueEl) {
+        bagValueEl.innerHTML = `<span style="color:#00d4ff">$${trade.currentValueUSD?.toFixed(2) || '0.00'}</span>`;
+      }
+
+      // PnL Total (réalisé + non réalisé)
+      const totalPnl = totalSold + (trade.currentValueUSD || 0) - trade.buyAmountUSD;
+      const totalPnlPercent = trade.buyAmountUSD > 0 ? (((totalSold + (trade.currentValueUSD || 0)) / trade.buyAmountUSD - 1) * 100) : 0;
+      const pnlEl = row.querySelector('.pnl-cell');
+      pnlEl.innerHTML = `
+        <span class="${totalPnl >= 0 ? 'pnl-positive' : 'pnl-negative'}">
+          ${totalPnl >= 0 ? '+' : ''}$${totalPnl.toFixed(2)}
+          <br>
+          <small>${totalPnlPercent >= 0 ? '+' : ''}${totalPnlPercent.toFixed(1)}%</small>
+        </span>
+      `;
+
+      // Mettre à jour le graphique
+      updateSingleChart(trade);
+    }
+
+    function updateScraperStatus(status) {
+      const dot = document.getElementById('scraper-status');
+      const text = document.getElementById('scraper-status-text');
+
+      if (status.isRunning) {
+        dot.classList.add('active');
+        dot.classList.remove('inactive');
+        text.textContent = `Actif - ${status.tokensKnown || 0} tokens surveillés`;
+      } else {
+        dot.classList.remove('active');
+        dot.classList.add('inactive');
+        text.textContent = 'Inactif';
+      }
+    }
+
+    function updateTPSLDisplay() {
+      const display = document.getElementById('tpsl-display');
+      const dot = document.getElementById('tpsl-status');
+      if (tpslConfig.enabled) {
+        dot.classList.add('active');
+        dot.classList.remove('inactive');
+        // Afficher les niveaux TP progressifs
+        const tpLevels = tpslConfig.tpLevels || [];
+        const tpText = tpLevels.map(l => `${l.multiplier}x`).join('/') || '1.5x/2x/3x';
+        const trailingText = tpslConfig.trailingStop ? ` | Trail: ${tpslConfig.trailingStop.distancePercent || 20}%` : '';
+        display.querySelector('span:last-child').textContent = `TP: ${tpText} | SL: ${tpslConfig.sl}%${trailingText}`;
+      } else {
+        dot.classList.remove('active');
+        dot.classList.add('inactive');
+        display.querySelector('span:last-child').textContent = 'TP/SL Désactivé';
+      }
+    }
+
+    function addLog(level, message) {
+      const consoleBox = document.getElementById('console-box');
+      const time = new Date().toLocaleTimeString('fr-FR');
+
+      const entry = document.createElement('div');
+      entry.className = 'log-entry';
+      entry.innerHTML = `<span class="log-time">[${time}]</span><span class="log-${level}">${message}</span>`;
+
+      consoleBox.appendChild(entry);
+
+      // Garder max 100 lignes
+      while (consoleBox.children.length > 100) {
+        consoleBox.removeChild(consoleBox.firstChild);
+      }
+
+      // Auto-scroll vers le bas
+      consoleBox.scrollTop = consoleBox.scrollHeight;
+    }
+
+    function updateStatus(status) {
+      if (status?.scanner?.isRunning) {
+        document.getElementById('scanner-status').classList.add('active');
+        document.getElementById('scanner-status').classList.remove('inactive');
+      }
+      if (status?.priceTracker?.isRunning) {
+        document.getElementById('tracker-status').classList.add('active');
+        document.getElementById('tracker-status').classList.remove('inactive');
+      }
+    }
+
+    function render() {
+      // Stats
+      document.getElementById('total-invested').textContent = `${stats.totalInvestedSOL?.toFixed(2) || 0} SOL`;
+      document.getElementById('current-value').textContent = `$${stats.totalCurrentValueUSD?.toFixed(2) || 0}`;
+
+      const pnlEl = document.getElementById('total-pnl');
+      pnlEl.textContent = `$${stats.totalPnlUSD?.toFixed(2) || 0}`;
+      pnlEl.className = `stat-value ${stats.totalPnlUSD >= 0 ? 'positive' : 'negative'}`;
+
+      const pnlPercentEl = document.getElementById('total-pnl-percent');
+      pnlPercentEl.textContent = `${stats.totalPnlPercent?.toFixed(2) || 0}%`;
+      pnlPercentEl.className = `stat-value ${stats.totalPnlPercent >= 0 ? 'positive' : 'negative'}`;
+
+      document.getElementById('win-count').textContent = stats.winCount || 0;
+      document.getElementById('loss-count').textContent = stats.lossCount || 0;
+      document.getElementById('trade-count').textContent = trades.length;
+
+      // TP/SL counts dans render()
+      const tpCountRender = soldTrades.filter(t => t.soldReason === 'tp').length;
+      const slCountRender = soldTrades.filter(t => t.soldReason === 'sl').length;
+      document.getElementById('tp-count').textContent = tpCountRender;
+      document.getElementById('sl-count').textContent = slCountRender;
+
+      // Total encaissé dans render()
+      const cashedActiveR = trades.reduce((sum, t) => sum + (t.totalSoldUSD || 0), 0);
+      const cashedSoldR = soldTrades.reduce((sum, t) => sum + (t.totalSoldUSD || 0) + (t.currentValueUSD || 0), 0);
+      document.getElementById('total-cashed').textContent = `$${(cashedActiveR + cashedSoldR).toFixed(2)}`;
+
+      // Best/Worst trades
+      if (stats.bestTrade) {
+        document.getElementById('best-trade').innerHTML = `
+          <strong>${stats.bestTrade.tokenSymbol}</strong>
+          <span class="pnl-positive">+${stats.bestTrade.pnlPercent.toFixed(2)}%</span>
+        `;
+      }
+      if (stats.worstTrade) {
+        document.getElementById('worst-trade').innerHTML = `
+          <strong>${stats.worstTrade.tokenSymbol}</strong>
+          <span class="pnl-negative">${stats.worstTrade.pnlPercent.toFixed(2)}%</span>
+        `;
+      }
+
+      // Trades table
+      const tbody = document.getElementById('trades-body');
+      const activeTrades = trades.filter(t => t.status === 'active').sort((a, b) =>
+        new Date(b.buyTimestamp) - new Date(a.buyTimestamp)
+      );
+
+      document.getElementById('empty-state').style.display = activeTrades.length === 0 ? 'block' : 'none';
+      document.querySelector('.trades-table').style.display = activeTrades.length === 0 ? 'none' : 'block';
+
+      tbody.innerHTML = activeTrades.map(trade => {
+        const multiplier = trade.buyPrice > 0 ? trade.currentPrice / trade.buyPrice : 1;
+        const timeAgo = getTimeAgo(trade.buyTimestamp);
+        const chartId = `chart-${trade.tokenAddress.slice(0, 8)}`;
+        const rowId = `row-${trade.tokenAddress.slice(0, 8)}`;
+        const bagPercent = trade.remainingBagPercent || 100;
+        const totalSold = trade.totalSoldUSD || 0;
+        const tpHit = trade.tpLevelsHit || [];
+        const trailingActive = trade.trailingStopActive || false;
+
+        return `
+          <tr id="${rowId}">
+            <td>
+              <div class="token-info">
+                <div>
+                  <div class="token-symbol">${trade.tokenSymbol}</div>
+                  <div class="token-name">${trade.tokenName}</div>
+                  <div class="token-address">${trade.tokenAddress.slice(0, 8)}...${trade.tokenAddress.slice(-6)}</div>
+                  <div style="margin-top:4px;">
+                    ${tpHit.map(tp => `<span style="background:rgba(0,255,136,0.2);color:#00ff88;padding:2px 6px;border-radius:4px;font-size:0.7rem;margin-right:4px;">✓${tp}</span>`).join('')}
+                    ${trailingActive ? `<span style="background:rgba(0,212,255,0.2);color:#00d4ff;padding:2px 6px;border-radius:4px;font-size:0.7rem;">🔄 Trailing</span>` : ''}
+                  </div>
+                </div>
+              </div>
+            </td>
+            <td>${formatMcap(trade.initialMcap)}</td>
+            <td class="mcap-current">${formatMcap(trade.currentMcap)}</td>
+            <td class="chart-cell">
+              <canvas id="${chartId}" class="mini-chart"></canvas>
+            </td>
+            <td>
+              <span class="multiplier ${multiplier >= 1 ? 'good' : 'bad'}">
+                ${multiplier.toFixed(2)}x
+              </span>
+            </td>
+            <td class="bag-cell">
+              <span style="color:${bagPercent < 50 ? '#ffaa00' : '#00d4ff'}">${bagPercent.toFixed(0)}%</span>
+            </td>
+            <td class="realized-cell">
+              <span style="color:${totalSold > 0 ? '#00ff88' : '#666'}; font-weight:${totalSold > 0 ? 'bold' : 'normal'}">
+                ${totalSold > 0 ? '+$' + totalSold.toFixed(2) : '-'}
+              </span>
+              ${totalSold > 0 ? `<br><small style="color:#00ff88">+${((totalSold / trade.buyAmountUSD) * 100).toFixed(0)}% récup</small>` : ''}
+            </td>
+            <td class="bag-value-cell">
+              <span style="color:#00d4ff">$${trade.currentValueUSD?.toFixed(2) || '0.00'}</span>
+            </td>
+            <td class="pnl-cell">
+              <span class="${(totalSold + (trade.currentValueUSD || 0) - trade.buyAmountUSD) >= 0 ? 'pnl-positive' : 'pnl-negative'}">
+                ${(totalSold + (trade.currentValueUSD || 0) - trade.buyAmountUSD) >= 0 ? '+' : ''}$${(totalSold + (trade.currentValueUSD || 0) - trade.buyAmountUSD).toFixed(2)}
+                <br>
+                <small>${(((totalSold + (trade.currentValueUSD || 0)) / trade.buyAmountUSD - 1) * 100) >= 0 ? '+' : ''}${(((totalSold + (trade.currentValueUSD || 0)) / trade.buyAmountUSD - 1) * 100).toFixed(1)}%</small>
+              </span>
+            </td>
+            <td class="time-cell">
+              <span class="time-ago">${getHoldingTime(trade.buyTimestamp)}</span>
+            </td>
+            <td>
+              <a href="https://trade.padre.gg/trade/solana/${trade.tokenAddress}" target="_blank" class="external-link">Padre</a>
+              <a href="https://dexscreener.com/solana/${trade.tokenAddress}" target="_blank" class="external-link" style="margin-left:5px;">DS</a>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      // Créer les mini-graphiques après le rendu
+      setTimeout(() => renderCharts(activeTrades), 50);
+
+      // Rendre les trades vendus
+      renderSoldTrades();
+    }
+
+    function renderSoldTrades() {
+      const soldSection = document.getElementById('sold-section');
+      const tbody = document.getElementById('sold-trades-body');
+      const sortedSold = [...soldTrades].sort((a, b) =>
+        new Date(b.soldAt) - new Date(a.soldAt)
+      );
+
+      document.getElementById('sold-count').textContent = sortedSold.length;
+      soldSection.style.display = sortedSold.length > 0 ? 'block' : 'none';
+
+      tbody.innerHTML = sortedSold.map(trade => {
+        const reasonLabel = {
+          tp: '<span style="color:#00ff88;">🎯 Take Profit</span>',
+          sl: '<span style="color:#ff4466;">🛑 Stop Loss</span>',
+          trailing: '<span style="color:#00d4ff;">🔄 Trailing Stop</span>',
+          manual: '<span style="color:#888;">✋ Manuel</span>'
+        };
+        const duration = getDuration(trade.buyTimestamp, trade.soldAt);
+
+        return `
+          <tr>
+            <td>
+              <div class="token-info">
+                <div>
+                  <div class="token-symbol">${trade.tokenSymbol}</div>
+                  <div class="token-name">${trade.tokenName}</div>
+                  <div class="token-address">${trade.tokenAddress.slice(0, 8)}...${trade.tokenAddress.slice(-6)}</div>
+                </div>
+              </div>
+            </td>
+            <td>${reasonLabel[trade.soldReason] || '-'}</td>
+            <td>${formatMcap(trade.initialMcap)}</td>
+            <td>${formatMcap(trade.currentMcap)}</td>
+            <td>
+              <span class="${trade.soldPnlPercent >= 0 ? 'pnl-positive' : 'pnl-negative'}">
+                ${trade.soldPnlPercent >= 0 ? '+' : ''}${trade.soldPnlPercent?.toFixed(2) || 0}%
+              </span>
+            </td>
+            <td class="time-ago">${duration}</td>
+            <td>
+              <a href="https://trade.padre.gg/trade/solana/${trade.tokenAddress}" target="_blank" class="external-link">Padre.gg</a>
+              <br>
+              <a href="https://dexscreener.com/solana/${trade.tokenAddress}" target="_blank" class="external-link">DexScreener</a>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function getDuration(start, end) {
+      const seconds = Math.floor((new Date(end) - new Date(start)) / 1000);
+      if (seconds < 60) return `${seconds}s`;
+      const minutes = Math.floor(seconds / 60);
+      if (minutes < 60) return `${minutes}m`;
+      const hours = Math.floor(minutes / 60);
+      const remainingMinutes = minutes % 60;
+      if (hours < 24) return `${hours}h ${remainingMinutes}m`;
+      const days = Math.floor(hours / 24);
+      return `${days}j ${hours % 24}h`;
+    }
+
+    function formatPrice(price) {
+      if (price < 0.00000001) return price.toExponential(2);
+      if (price < 0.0001) return price.toFixed(10);
+      if (price < 0.01) return price.toFixed(8);
+      if (price < 1) return price.toFixed(6);
+      return price.toFixed(4);
+    }
+
+    function formatMcap(mcap) {
+      if (!mcap || mcap === 0) return '-';
+      if (mcap >= 1000000000) return `$${(mcap / 1000000000).toFixed(2)}B`;
+      if (mcap >= 1000000) return `$${(mcap / 1000000).toFixed(2)}M`;
+      if (mcap >= 1000) return `$${(mcap / 1000).toFixed(1)}K`;
+      return `$${mcap.toFixed(0)}`;
+    }
+
+    function getTimeAgo(timestamp) {
+      const seconds = Math.floor((new Date() - new Date(timestamp)) / 1000);
+      if (seconds < 60) return `${seconds}s`;
+      const minutes = Math.floor(seconds / 60);
+      if (minutes < 60) return `${minutes}m`;
+      const hours = Math.floor(minutes / 60);
+      if (hours < 24) return `${hours}h`;
+      const days = Math.floor(hours / 24);
+      return `${days}j`;
+    }
+
+    function getHoldingTime(timestamp) {
+      const seconds = Math.floor((new Date() - new Date(timestamp)) / 1000);
+      const minutes = Math.floor(seconds / 60);
+      const hours = Math.floor(minutes / 60);
+
+      if (hours > 0) {
+        return `${hours}h ${minutes % 60}m`;
+      } else if (minutes > 0) {
+        return `${minutes}m ${seconds % 60}s`;
+      } else {
+        return `${seconds}s`;
+      }
+    }
+
+    function formatTime(timestamp) {
+      const date = new Date(timestamp);
+      return date.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    }
+
+    // Stocker les instances de graphiques pour les détruire avant de les recréer
+    const chartInstances = {};
+
+    function renderCharts(trades) {
+      trades.forEach(trade => updateSingleChart(trade));
+    }
+
+    function updateSingleChart(trade) {
+      const chartId = `chart-${trade.tokenAddress.slice(0, 8)}`;
+      const canvas = document.getElementById(chartId);
+      if (!canvas) return;
+
+      const history = trade.priceHistory || [];
+      if (history.length < 2) return;
+
+      // Prendre les 30 derniers points max
+      const recentHistory = history.slice(-30);
+      const multipliers = recentHistory.map(h => h.multiplier);
+      const isPositive = multipliers[multipliers.length - 1] >= 1;
+
+      // Si le graphique existe, mettre à jour les données
+      if (chartInstances[chartId]) {
+        const chart = chartInstances[chartId];
+        chart.data.labels = recentHistory.map(() => '');
+        chart.data.datasets[0].data = multipliers;
+        chart.data.datasets[0].borderColor = isPositive ? '#00ff88' : '#ff4466';
+        chart.data.datasets[0].backgroundColor = isPositive ? 'rgba(0, 255, 136, 0.1)' : 'rgba(255, 68, 102, 0.1)';
+        chart.options.scales.y.min = Math.min(...multipliers) * 0.95;
+        chart.options.scales.y.max = Math.max(...multipliers) * 1.05;
+        chart.update('none'); // 'none' = pas d'animation
+        return;
+      }
+
+      // Sinon, créer le graphique
+      const ctx = canvas.getContext('2d');
+      chartInstances[chartId] = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: recentHistory.map(() => ''),
+          datasets: [{
+            data: multipliers,
+            borderColor: isPositive ? '#00ff88' : '#ff4466',
+            backgroundColor: isPositive ? 'rgba(0, 255, 136, 0.1)' : 'rgba(255, 68, 102, 0.1)',
+            borderWidth: 2,
+            fill: true,
+            tension: 0.3,
+            pointRadius: 0,
+          }]
+        },
+        options: {
+          responsive: false,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { enabled: false }
+          },
+          scales: {
+            x: { display: false },
+            y: {
+              display: false,
+              min: Math.min(...multipliers) * 0.95,
+              max: Math.max(...multipliers) * 1.05
+            }
+          },
+          animation: false
+        }
+      });
+    }
+
+    function showNotification(message) {
+      const notif = document.createElement('div');
+      notif.className = 'notification';
+      notif.textContent = message;
+      document.body.appendChild(notif);
+      setTimeout(() => notif.remove(), 3000);
+    }
+
+    async function clearTrades() {
+      if (confirm('Êtes-vous sûr de vouloir supprimer tous les trades ?')) {
+        await fetch('/api/clear', { method: 'POST' });
+      }
+    }
+
+    async function addToken() {
+      const input = document.getElementById('token-input');
+      const address = input.value.trim();
+      if (!address) {
+        showNotification('Entrez une adresse de token');
+        return;
+      }
+
+      try {
+        const response = await fetch('/api/add-token', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ tokenAddress: address }),
+        });
+        const data = await response.json();
+        if (data.success) {
+          showNotification(`Token ${data.trade.tokenSymbol} ajouté !`);
+          input.value = '';
+        } else {
+          showNotification(data.message || 'Erreur');
+        }
+      } catch (error) {
+        showNotification('Erreur: ' + error.message);
+      }
+    }
+
+    // Permettre l'ajout avec Enter
+    document.getElementById('token-input').addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') addToken();
+    });
+
+    async function showBrowserScript() {
+      const response = await fetch('/browser-script.js');
+      const script = await response.text();
+      document.getElementById('browser-script-code').textContent = script;
+      document.getElementById('browser-script-modal').style.display = 'block';
+    }
+
+    function hideBrowserScript() {
+      document.getElementById('browser-script-modal').style.display = 'none';
+    }
+
+    function copyBrowserScript() {
+      const code = document.getElementById('browser-script-code').textContent;
+      navigator.clipboard.writeText(code).then(() => {
+        showNotification('Script copié !');
+      });
+    }
+
+    // Initialisation
+    connectWebSocket();
+
+    // Mise à jour du temps relatif toutes les 30s
+    setInterval(render, 30000);
+  </script>
+</body>
+</html>

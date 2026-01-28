@@ -1,0 +1,1980 @@
+📂 Chargé 6 trades depuis le fichier
+
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║   ███████╗████████╗ █████╗ ██╗     ██╗  ██╗              ║
+║   ██╔════╝╚══██╔══╝██╔══██╗██║     ██║ ██╔╝              ║
+║   ███████╗   ██║   ███████║██║     █████╔╝               ║
+║   ╚════██║   ██║   ██╔══██║██║     ██╔═██╗               ║
+║   ███████║   ██║   ██║  ██║███████╗██║  ██╗              ║
+║   ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝              ║
+║                                                           ║
+║   🎮 Simulateur de Trading - Print Scan                   ║
+║                                                           ║
+╚═══════════════════════════════════════════════════════════╝
+
+📋 Configuration:
+   • Montant d'achat simulé: 0.1 SOL
+   • Intervalle de scan: 5 secondes
+   • Intervalle de mise à jour des prix: 3 secondes
+   • Port du dashboard: 3000
+
+📂 6 trade(s) existant(s) chargé(s)
+   PnL actuel: $-18.18 (-23.68%)
+
+🌐 Dashboard disponible sur: http://localhost:3000
+🔍 Démarrage du scanner...
+   Intervalle de scan: 5s
+   Montant d'achat simulé: 0.1 SOL
+   Mode: DexScreener API + fichier manuel (./new-tokens.txt)
+📈 Démarrage du tracker de prix...
+   Intervalle de mise à jour: 3s
+   API: DexScreener (gratuit)
+
+📈 Mise à jour #1: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+🌐 Démarrage du scraper stalk.fun...
+🌐 Scraper Chrome MCP activé
+   ℹ️ Garde un onglet Chrome ouvert sur https://stalk.fun/print-scan
+   ℹ️ Le bot synchronisera automatiquement les nouveaux tokens
+
+✅ Bot démarré avec succès!
+   Appuyez sur Ctrl+C pour arrêter.
+
+
+📈 Mise à jour #2: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #3: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #4: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #5: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #6: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #7: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #8: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+📱 Nouveau client dashboard connecté
+
+📈 Mise à jour #9: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #10: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #11: 6 prix mis à jour
+   PnL Total: [31m$-18.99 (-24.74%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #12: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #13: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #14: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #15: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #16: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #17: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #18: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #19: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #20: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #21: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #22: 6 prix mis à jour
+   PnL Total: [31m$-19.66 (-25.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #23: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #24: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #25: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #26: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #27: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #28: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #29: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #30: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #31: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #32: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #33: 6 prix mis à jour
+   PnL Total: [31m$-21.87 (-28.50%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #34: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #35: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #36: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #37: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #38: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #39: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #40: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #41: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #42: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #43: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #44: 6 prix mis à jour
+   PnL Total: [31m$-21.26 (-27.70%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #45: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #46: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #47: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #48: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #49: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #50: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #51: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #52: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #53: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #54: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #55: 6 prix mis à jour
+   PnL Total: [31m$-21.49 (-28.00%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #56: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #57: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #58: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #59: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #60: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #61: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #62: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #63: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #64: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #65: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #66: 6 prix mis à jour
+   PnL Total: [31m$-22.68 (-29.55%)[0m
+   Wins: 0 | Losses: 6
+
+📈 Mise à jour #67: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #68: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #69: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #70: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #71: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #72: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #73: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #74: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #75: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #76: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #77: 6 prix mis à jour
+   PnL Total: [31m$-21.29 (-27.75%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #78: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #79: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #80: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #81: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #82: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #83: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #84: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #85: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #86: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+📈 Mise à jour #87: 6 prix mis à jour
+   PnL Total: [31m$-21.97 (-28.62%)[0m
+   Wins: 1 | Losses: 5
+
+🟢 NOUVEAU TRADE SIMULÉ:
+   Token: Buckets (Buckets)
+   Adresse: BFANzhQ1XhhKgwtrzGLTj973ej8wi88EaLb5iquWpump
+   Prix d'achat: $0.0000253400
+   Tokens reçus: 502,091.555
+   Montant investi: 0.1 SOL ($12.72)
+   Market Cap: $25,348
+
+🟢 NOUVEAU TRADE SIMULÉ:
+   Token: EGGCOIN (EggCoin)
+   Adresse: Ax4SvQzXrwgiq1stnV9iXyBtnWXuzNokNnSdafMEpump
+   Prix d'achat: $0.0000288500
+   Tokens reçus: 441,005.199
+   Montant investi: 0.1 SOL ($12.72)
+   Market Cap: $28,854.07
+
+🟢 NOUVEAU TRADE SIMULÉ:
+   Token: ERECT (Erect-Crested Penguin)
+   Adresse: 26QAqP9isT4N67JZHrPocAAcPCo43o7pu3tJ8V3tpump
+   Prix d'achat: $0.0000139900
+   Tokens reçus: 909,435.311
+   Montant investi: 0.1 SOL ($12.72)
+   Market Cap: $13,994.5
+
+📊 Scan #53: 3 nouveau(x) token(s) détecté(s)
+
+📈 Mise à jour #88: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #89: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #90: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #91: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #92: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #93: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #94: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #95: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #96: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #97: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #98: 9 prix mis à jour
+   PnL Total: [31m$-22.42 (-19.51%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #99: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #100: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #101: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #102: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #103: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #104: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #105: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #106: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #107: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #108: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #109: 9 prix mis à jour
+   PnL Total: [31m$-22.75 (-19.80%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #110: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #111: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #112: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #113: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #114: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #115: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #116: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #117: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #118: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #119: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #120: 9 prix mis à jour
+   PnL Total: [31m$-25.46 (-22.15%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #121: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #122: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #123: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #124: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #125: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #126: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #127: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #128: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #129: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #130: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #131: 9 prix mis à jour
+   PnL Total: [31m$-25.04 (-21.79%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #132: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #133: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #134: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #135: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #136: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #137: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #138: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #139: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #140: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #141: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #142: 9 prix mis à jour
+   PnL Total: [31m$-26.88 (-23.39%)[0m
+   Wins: 1 | Losses: 8
+
+📈 Mise à jour #143: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #144: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #145: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #146: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #147: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #148: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #149: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #150: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #151: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #152: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #153: 9 prix mis à jour
+   PnL Total: [31m$-27.92 (-24.30%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #154: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #155: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #156: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #157: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #158: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #159: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #160: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #161: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #162: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #163: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #164: 9 prix mis à jour
+   PnL Total: [31m$-29.04 (-25.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #165: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #166: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #167: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #168: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #169: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #170: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #171: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #172: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #173: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #174: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #175: 9 prix mis à jour
+   PnL Total: [31m$-30.57 (-26.60%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #176: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #177: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #178: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #179: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #180: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #181: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #182: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #183: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #184: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #185: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #186: 9 prix mis à jour
+   PnL Total: [31m$-30.43 (-26.48%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #187: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #188: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #189: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #190: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #191: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #192: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #193: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #194: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #195: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #196: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #197: 9 prix mis à jour
+   PnL Total: [31m$-30.09 (-26.18%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #198: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #199: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #200: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #201: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #202: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #203: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #204: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #205: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #206: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #207: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #208: 9 prix mis à jour
+   PnL Total: [31m$-31.96 (-27.82%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #209: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #210: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #211: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #212: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #213: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #214: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #215: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #216: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #217: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #218: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #219: 9 prix mis à jour
+   PnL Total: [31m$-31.85 (-27.71%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #220: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #221: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #222: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #223: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #224: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #225: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #226: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #227: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #228: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #229: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #230: 9 prix mis à jour
+   PnL Total: [31m$-31.41 (-27.33%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #231: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #232: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #233: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #234: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #235: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #236: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #237: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #238: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #239: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #240: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #241: 9 prix mis à jour
+   PnL Total: [31m$-32.91 (-28.64%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #242: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #243: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #244: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #245: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #246: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #247: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #248: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #249: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #250: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #251: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #252: 9 prix mis à jour
+   PnL Total: [31m$-33.83 (-29.44%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #253: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #254: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #255: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #256: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #257: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #258: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #259: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #260: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #261: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #262: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #263: 9 prix mis à jour
+   PnL Total: [31m$-33.63 (-29.27%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #264: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #265: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #266: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #267: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #268: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #269: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #270: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #271: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #272: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #273: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #274: 9 prix mis à jour
+   PnL Total: [31m$-34.04 (-29.62%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #275: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #276: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #277: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #278: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #279: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #280: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #281: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #282: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #283: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #284: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #285: 9 prix mis à jour
+   PnL Total: [31m$-34.29 (-29.84%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #286: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #287: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #288: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #289: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #290: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #291: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #292: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #293: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #294: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #295: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #296: 9 prix mis à jour
+   PnL Total: [31m$-35.70 (-31.07%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #297: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #298: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #299: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #300: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #301: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #302: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #303: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #304: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+📴 Client dashboard déconnecté
+
+📈 Mise à jour #305: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+📱 Nouveau client dashboard connecté
+
+📈 Mise à jour #306: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+
+📈 Mise à jour #307: 9 prix mis à jour
+   PnL Total: [31m$-35.82 (-31.17%)[0m
+   Wins: 0 | Losses: 9
+
+🟢 NOUVEAU TRADE SIMULÉ:
+   Token: R (R is for Remigration)
+   Adresse: FD6Yvxe8qTnyEqQVHyo9cQbHFmb5fGvhLbCx4V2opump
+   Prix d'achat: $0.0000250700
+   Tokens reçus: 507,658.556
+   Montant investi: 0.1 SOL ($12.73)
+   Market Cap: $25,079.33
+
+🟢 NOUVEAU TRADE SIMULÉ:
+   Token: Shibako (シバコ)
+   Adresse: 67YVfizvV3j2sWv2GSdXaSozCySPc4RGJn3v6nP4nzV7
+   Prix d'achat: $0.0000053910
+   Tokens reçus: 2,360,786.496
+   Montant investi: 0.1 SOL ($12.73)
+   Market Cap: $5,391.58
+
+📈 Mise à jour #308: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #309: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #310: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #311: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #312: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #313: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #314: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #315: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #316: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #317: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #318: 11 prix mis à jour
+   PnL Total: [31m$-36.25 (-25.82%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #319: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #320: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #321: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #322: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #323: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #324: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #325: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #326: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #327: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #328: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #329: 11 prix mis à jour
+   PnL Total: [31m$-37.42 (-26.66%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #330: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #331: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #332: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #333: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #334: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #335: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #336: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #337: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #338: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #339: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #340: 11 prix mis à jour
+   PnL Total: [31m$-36.22 (-25.80%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #341: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #342: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #343: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #344: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #345: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #346: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #347: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #348: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #349: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #350: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #351: 11 prix mis à jour
+   PnL Total: [31m$-37.14 (-26.46%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #352: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #353: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #354: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #355: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #356: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #357: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #358: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #359: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #360: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #361: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #362: 11 prix mis à jour
+   PnL Total: [31m$-36.72 (-26.16%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #363: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #364: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #365: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #366: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #367: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #368: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #369: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #370: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #371: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #372: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #373: 11 prix mis à jour
+   PnL Total: [31m$-38.11 (-27.15%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #374: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #375: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #376: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #377: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #378: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #379: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #380: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #381: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #382: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #383: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #384: 11 prix mis à jour
+   PnL Total: [31m$-37.72 (-26.87%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #385: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #386: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #387: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #388: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #389: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #390: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #391: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #392: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #393: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #394: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #395: 11 prix mis à jour
+   PnL Total: [31m$-36.78 (-26.20%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #396: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #397: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #398: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+📴 Client dashboard déconnecté
+📱 Nouveau client dashboard connecté
+
+📈 Mise à jour #399: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #400: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #401: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #402: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #403: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #404: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #405: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #406: 11 prix mis à jour
+   PnL Total: [31m$-36.01 (-25.65%)[0m
+   Wins: 1 | Losses: 10
+
+📈 Mise à jour #407: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #408: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #409: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #410: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+📴 Client dashboard déconnecté
+
+📈 Mise à jour #411: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #412: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+📱 Nouveau client dashboard connecté
+
+📈 Mise à jour #413: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #414: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #415: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #416: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #417: 11 prix mis à jour
+   PnL Total: [31m$-40.86 (-29.11%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #418: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #419: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #420: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #421: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #422: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #423: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #424: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #425: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #426: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #427: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #428: 11 prix mis à jour
+   PnL Total: [31m$-40.75 (-29.03%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #429: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #430: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #431: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #432: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #433: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #434: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #435: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #436: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #437: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #438: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #439: 11 prix mis à jour
+   PnL Total: [31m$-41.57 (-29.61%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #440: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #441: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #442: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #443: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #444: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #445: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #446: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+📴 Client dashboard déconnecté
+📱 Nouveau client dashboard connecté
+
+📈 Mise à jour #447: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #448: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #449: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #450: 11 prix mis à jour
+   PnL Total: [31m$-42.35 (-30.17%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #451: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #452: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #453: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #454: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #455: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #456: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #457: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #458: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #459: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #460: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #461: 11 prix mis à jour
+   PnL Total: [31m$-44.04 (-31.37%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #462: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #463: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #464: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #465: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #466: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #467: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #468: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #469: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #470: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #471: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
+
+📈 Mise à jour #472: 11 prix mis à jour
+   PnL Total: [31m$-44.89 (-31.98%)[0m
+   Wins: 0 | Losses: 11
